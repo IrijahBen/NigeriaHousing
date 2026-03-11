@@ -1,0 +1,15 @@
+{
+  "ExpandedNodes": [
+    "",
+    "\\public",
+    "\\src",
+    "\\src\\components",
+    "\\src\\contexts",
+    "\\src\\data",
+    "\\src\\hooks",
+    "\\src\\lib",
+    "\\src\\pages"
+  ],
+  "SelectedNode": "\\src\\components\\FloatingWhatsApp.tsx",
+  "PreviewInSolutionExplorer": false
+}
